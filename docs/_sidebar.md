@@ -43,6 +43,15 @@
 
 }
 
+/* Dark mode colours to match SFU branding visual styling, for devices set to dark */
+@media (prefers-color-scheme: dark) {
+:root {
+    --theme-color: #EA7688!important;
+    --link-color: #EA7688!important;
+    --link-underline-color: #EA7688!important;
+}
+}
+
 .markdown-section {
     font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif !important;
     font-size: var(--font-size) !important;

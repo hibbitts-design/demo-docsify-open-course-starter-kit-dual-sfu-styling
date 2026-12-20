@@ -29,8 +29,9 @@ body .markdown-section {
 */
 
 /* Dark mode colours to match SFU branding visual styling for use with light + dark theme (uncomment to use) */
+/*
 @media (prefers-color-scheme: dark) {
-:root:not(.light-embed) {
+:root {
     --theme-color: #EA7688;
     --link-color: #EA7688;
     --link-color-hover: var(--link-color);
@@ -40,6 +41,7 @@ body .markdown-section {
     --blockquote-border-color: #757B7F;
     }
 }
+*/
 
 /* CSS to better visually match Docsify pages within Moodle LMS (uncomment to use) */
 /*
